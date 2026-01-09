@@ -4,6 +4,6 @@ void system_init(void) {
   // Inicialización del sistema
 }
 
-void systems_sleep(void) {
+void system_sleep(void) {
   // Poner el sistema en modo de suspensión
 }

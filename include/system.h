@@ -4,7 +4,7 @@
 
 void system_init(void);
 
-void systems_sleep(void);
+void system_sleep(void);
 
 
 #endif // SYSTEM_H__

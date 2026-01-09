@@ -3,6 +3,6 @@
 
 void comms_init(void);
 
-void comms_send(void);
+void  comms_send(void);
 
 #endif // COMMS_H__

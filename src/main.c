@@ -1,5 +1,8 @@
 #include "sensors.h"
 #include "system.h"
+#include "comms.h"
+#include "pump.h"
+
 
 void app_main() {
 
@@ -11,7 +14,7 @@ void app_main() {
 
     sensors_update();  // Actualiza los sensores
 
-    comms_sendData();
+    comms_send();
     pump_actuate();  // Actúa sobre la bomba
 
     system_sleep();  // Duerme el sistema
